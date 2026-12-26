@@ -1,16 +1,16 @@
-## Hi there 👋
+# RhythmReach website
 
-<!--
-**rhythmreach/rhythmreach** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Next.js (App Router), TypeScript, Tailwind CSS and Framer Motion. Needs Node 22 or newer.
 
-Here are some ideas to get you started:
+    npm install
+    npm run dev        # http://localhost:3000
+    npm run lint
+    npm run typecheck
+    npm run build && npm start
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Wording, links and menus: `content/site.ts` and `content/home.ts`
+- Colours, type, radius and shadows: `app/globals.css`
+- Shared components: `components/ui`
+- Logo files: `public/brand` (from the master .ai artwork)
+
+Status: milestone 1 (homepage). Menu items lead to homepage sections until their pages exist.
