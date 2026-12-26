@@ -15,9 +15,9 @@ function listOf(items: string[]) {
 }
 
 /** Writes an enquiry the visitor sends themselves. Swap for a server-backed form when email is connected. */
-export function EnquiryForm({ initialService }: { initialService?: string }) {
+export function EnquiryForm({ initialService, initialType = "" }: { initialService?: string; initialType?: string }) {
   const [name, setName] = useState("");
-  const [type, setType] = useState("");
+  const [type, setType] = useState(initialType);
   const [picked, setPicked] = useState<string[]>(initialService && allServices.includes(initialService) ? [initialService] : []);
   const [note, setNote] = useState("");
   const [status, setStatus] = useState("");

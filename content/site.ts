@@ -10,16 +10,15 @@ export const site = {
 } as const;
 
 /**
- * Entries that start with "/#" point at a homepage section until their page is built.
- * Change the href here and every menu follows.
+ * Change an href here and every menu follows.
  */
 export const mainNav = [
   { label: "Home", href: "/" },
   { label: "About", href: "/about" },
   { label: "Services", href: "/services" },
-  { label: "Distribution", href: "/#distribution" },
-  { label: "For Artists", href: "/#artists" },
-  { label: "For Labels", href: "/#labels" },
+  { label: "Distribution", href: "/music-distribution" },
+  { label: "For Artists", href: "/for-artists" },
+  { label: "For Labels", href: "/for-labels" },
   { label: "Contact", href: "/contact" },
 ] as const;
 

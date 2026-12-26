@@ -13,4 +13,4 @@ Next.js (App Router), TypeScript, Tailwind CSS and Framer Motion. Needs Node 22 
 - Shared components: `components/ui`
 - Logo files: `public/brand` (from the master .ai artwork)
 
-Status: Home, About, Services and Contact are built. Menu items without a page yet lead to homepage sections.
+Status: Home, About, Services, Music Distribution, For Artists, For Labels and Contact are built.

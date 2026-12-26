@@ -1,3 +1,5 @@
+import { ArrowRight } from "lucide-react";
+import { ButtonLink } from "@/components/ui/button";
 import { Container } from "@/components/ui/container";
 import { Reveal } from "@/components/ui/reveal";
 import { SectionHeading } from "@/components/ui/section-heading";
@@ -24,6 +26,9 @@ export function ReleasePath() {
             </li>
           ))}
         </ol>
+        <ButtonLink href="/music-distribution" size="lg" variant="light" className="mt-12">
+          About distribution <ArrowRight size={18} aria-hidden />
+        </ButtonLink>
       </Container>
     </section>
   );

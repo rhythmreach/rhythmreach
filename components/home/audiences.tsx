@@ -3,7 +3,6 @@ import { ButtonLink } from "@/components/ui/button";
 import { Container } from "@/components/ui/container";
 import { Reveal } from "@/components/ui/reveal";
 import { audiences } from "@/content/home";
-import { startLink } from "@/content/site";
 import { cn } from "@/lib/cn";
 
 export function Audiences() {
@@ -27,8 +26,8 @@ export function Audiences() {
                     </li>
                   ))}
                 </ul>
-                <ButtonLink href={startLink.href} size="lg" variant={dark ? "light" : "primary"} className="mt-auto self-start">
-                  {dark ? "Talk about your label" : "Talk about your music"} <ArrowRight size={18} aria-hidden />
+                <ButtonLink href={dark ? "/for-labels" : "/for-artists"} size="lg" variant={dark ? "light" : "primary"} className="mt-auto self-start">
+                  {dark ? "See what labels get" : "See what artists get"} <ArrowRight size={18} aria-hidden />
                 </ButtonLink>
               </article>
             </Reveal>
