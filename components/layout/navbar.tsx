@@ -3,6 +3,7 @@
 import { AnimatePresence, motion } from "framer-motion";
 import { Menu, X } from "lucide-react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { Badge } from "@/components/ui/badge";
 import { ButtonLink } from "@/components/ui/button";
@@ -15,6 +16,7 @@ export function Navbar() {
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const toggle = useRef<HTMLButtonElement>(null);
+  const pathname = usePathname();
   const close = () => setOpen(false);
 
   useEffect(() => {
@@ -46,13 +48,13 @@ export function Navbar() {
   return (
     <header className={cn("sticky top-0 z-50 border-b bg-paper transition-colors", scrolled || open ? "border-line" : "border-transparent")}>
       <Container className="flex h-[72px] items-center justify-between gap-6">
-        <Link href="/#home" onClick={close} className="shrink-0 rounded-md">
+        <Link href="/" onClick={close} className="shrink-0 rounded-md">
           <Logo className="h-10 w-auto" />
         </Link>
 
         <nav aria-label="Main" className="hidden items-center gap-1 min-[1160px]:flex">
           {mainNav.map((item) => (
-            <Link key={item.label} href={item.href} className="rounded-lg px-3 py-2 text-[15px] font-medium text-muted transition-colors hover:text-ink">
+            <Link key={item.label} href={item.href} aria-current={pathname === item.href ? "page" : undefined} className="rounded-lg px-3 py-2 text-[15px] font-medium text-muted transition-colors hover:text-ink aria-[current=page]:text-violet">
               {item.label}
             </Link>
           ))}
@@ -92,7 +94,7 @@ export function Navbar() {
             <Container className="flex min-h-full flex-col pt-4 pb-8">
               <nav aria-label="Mobile" className="flex flex-col">
                 {mainNav.map((item) => (
-                  <Link key={item.label} href={item.href} onClick={close} className="border-b border-line py-3.5 font-display text-2xl font-bold tracking-tight">
+                  <Link key={item.label} href={item.href} onClick={close} aria-current={pathname === item.href ? "page" : undefined} className="border-b border-line py-3.5 font-display text-2xl font-bold tracking-tight aria-[current=page]:text-violet">
                     {item.label}
                   </Link>
                 ))}

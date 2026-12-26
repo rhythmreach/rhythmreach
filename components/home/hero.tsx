@@ -21,7 +21,7 @@ export function Hero() {
               <ButtonLink href={startLink.href} size="lg">
                 {startLink.label} <ArrowRight size={18} aria-hidden />
               </ButtonLink>
-              <ButtonLink href="/#services" size="lg" variant="secondary">
+              <ButtonLink href="/services" size="lg" variant="secondary">
                 See our services
               </ButtonLink>
             </div>

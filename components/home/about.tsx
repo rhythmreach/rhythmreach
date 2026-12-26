@@ -1,4 +1,6 @@
+import { ArrowRight } from "lucide-react";
 import { LogoMark } from "@/components/layout/logo";
+import { ButtonLink } from "@/components/ui/button";
 import { Container } from "@/components/ui/container";
 import { Reveal } from "@/components/ui/reveal";
 import { SectionHeading } from "@/components/ui/section-heading";
@@ -19,9 +21,14 @@ export function About() {
             <p>RhythmReach is a music distribution and digital music management company. We help independent artists, singers, producers, content creators and record labels distribute, manage, protect and grow their music.</p>
             <p>We work with clients in India and internationally.</p>
           </div>
-          <div className="mt-9 border-t border-line pt-6">
-            <p className="font-display text-xl font-bold">{site.founder.name}</p>
-            <p className="text-muted">{site.founder.role}</p>
+          <div className="mt-9 flex flex-wrap items-center justify-between gap-6 border-t border-line pt-6">
+            <div>
+              <p className="font-display text-xl font-bold">{site.founder.name}</p>
+              <p className="text-muted">{site.founder.role}</p>
+            </div>
+            <ButtonLink href="/about" variant="secondary">
+              About us <ArrowRight size={17} aria-hidden />
+            </ButtonLink>
           </div>
         </Reveal>
       </Container>

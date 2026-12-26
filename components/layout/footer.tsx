@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Container } from "@/components/ui/container";
-import { allServices } from "@/content/home";
+import { serviceList } from "@/content/services";
 import { mainNav, portalLink, site } from "@/content/site";
 import { Logo } from "./logo";
 
@@ -20,9 +20,9 @@ export function Footer() {
         <div className="md:order-last md:col-span-2 lg:order-none lg:col-span-1">
           <h2 className="text-base tracking-normal">Services</h2>
           <ul className="mt-3 grid gap-x-8 sm:grid-cols-2">
-            {allServices.map((name) => (
-              <li key={name}>
-                <Link href="/#services" className={`${link} inline-block py-1.5`}>{name}</Link>
+            {serviceList.map(({ slug, name }) => (
+              <li key={slug}>
+                <Link href={`/services#${slug}`} className={`${link} inline-block py-1.5`}>{name}</Link>
               </li>
             ))}
           </ul>

@@ -4,43 +4,6 @@ export const stats = [
   { value: "India and worldwide", label: "the markets we serve" },
 ];
 
-export type Service = { name: string; text: string };
-
-export const services = {
-  distribute: {
-    title: "Distribute",
-    items: [
-      { name: "Digital Music Distribution", text: "Singles, EPs and albums delivered to digital platforms with the right audio, artwork, credits and date." },
-    ],
-  },
-  youtube: {
-    title: "YouTube",
-    items: [
-      { name: "YouTube Channel Management", text: "Uploads, playlists, metadata and channel upkeep." },
-      { name: "YouTube CMS Management", text: "Assets, ownership and policies kept in order." },
-      { name: "YouTube Content ID", text: "Your recordings matched wherever they are reused." },
-    ],
-  },
-  grow: {
-    title: "Grow",
-    items: [
-      { name: "Music Marketing", text: "Release campaigns planned around your audience." },
-      { name: "Music SEO", text: "Titles, tags and descriptions people can find." },
-    ],
-  },
-  manage: {
-    title: "Manage",
-    items: [
-      { name: "Music Rights Management", text: "Who owns what, recorded clearly for every track." },
-      { name: "Royalty Reporting", text: "Earnings set out in reports you can follow." },
-      { name: "Record Label Management", text: "Catalogue and release operations for labels." },
-      { name: "Artist Management", text: "Releases and channels planned as one career." },
-    ],
-  },
-} satisfies Record<string, { title: string; items: Service[] }>;
-
-export const allServices = Object.values(services).flatMap((g) => g.items.map((i) => i.name));
-
 export const steps = [
   { title: "Send", text: "Share your master, artwork, credits and preferred date." },
   { title: "Prepare", text: "We check files and metadata, and tell you what needs fixing before it goes out." },

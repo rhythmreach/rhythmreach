@@ -10,18 +10,18 @@ export const site = {
 } as const;
 
 /**
- * Each entry points at a homepage section for now. When a page is built,
- * change its href here (for example "/about") and every menu follows.
+ * Entries that start with "/#" point at a homepage section until their page is built.
+ * Change the href here and every menu follows.
  */
 export const mainNav = [
-  { label: "Home", href: "/#home" },
-  { label: "About", href: "/#about" },
-  { label: "Services", href: "/#services" },
+  { label: "Home", href: "/" },
+  { label: "About", href: "/about" },
+  { label: "Services", href: "/services" },
   { label: "Distribution", href: "/#distribution" },
   { label: "For Artists", href: "/#artists" },
   { label: "For Labels", href: "/#labels" },
-  { label: "Contact", href: "/#contact" },
+  { label: "Contact", href: "/contact" },
 ] as const;
 
 export const portalLink = { label: "Client Portal", href: "/#client-portal" } as const;
-export const startLink = { label: "Get Started", href: "/#contact" } as const;
+export const startLink = { label: "Get Started", href: "/contact" } as const;
